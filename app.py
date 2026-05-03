@@ -3,7 +3,7 @@ import pandas as pd
 from sklearn.linear_model import LinearRegression
 
 # Load data
-df = pd.read_csv("homeprices(1).CSV")
+df = pd.read_csv("homeprices(1).csv")
 
 # Train model
 X = df[['area']]
